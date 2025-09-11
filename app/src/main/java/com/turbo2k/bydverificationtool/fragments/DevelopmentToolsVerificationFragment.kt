@@ -120,7 +120,7 @@ class DevelopmentToolsVerificationFragment : Fragment() {
 
             val strategy = strategyManager.getStrategy(configKey, listOf(configItemKey))
 
-            strategy.getStrategyConfigs()[configItemKey] = if (!switch.isChecked) {
+            strategy.getStrategyConfigs()[configItemKey] = if (switch.isChecked) {
                 StrategyConfigurationConstants.DISABLED_VALUE
             } else {
                 StrategyConfigurationConstants.ENABLED_VALUE
