@@ -27,6 +27,6 @@
     <string name="platform_name_label">Platform: %1$s</string>
     <string name="firmware_version_label">Firmware: %1$s</string>
     <string name="app_version_label">Version: %1$s (%2$s)</string>
-    <string name="author_label">Author: 2urbo2k</string>
+    <string name="author_label">Author: 2urbo</string>
 
 </resources>
