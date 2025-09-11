@@ -41,7 +41,7 @@ class MainActivity : AppCompatActivity(), PlatformCompatibilityProvider, SystemP
             val deviceProperty = getSystemProperty(PlatformConstants.DEVICE_PROPERTY_KEY)
             if (PlatformConstants.SUPPORTED_PLATFORMS.containsIgnoreCase(deviceProperty)) {
                 val firmwareVersion = getSystemProperty(PlatformConstants.FIRMWARE_VERSION_PROPERTY_KEY)
-                PlatformConstants.SUPPORTED_FIRMWARE_VERSIONS.containsIgnoreCase(firmwareVersion)
+                return PlatformConstants.SUPPORTED_FIRMWARE_VERSIONS.containsIgnoreCase(firmwareVersion)
             }
             false
         } catch (e: Exception) {
